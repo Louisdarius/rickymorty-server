@@ -131,7 +131,7 @@ npm run import-rickmorty
 npm run dev
 ```
 
-Server: [http://localhost:4000/graphql](http://localhost:4000/graphql)
+Server: [http://localhost:3000/graphql](http://localhost:3000/graphql)
 
 > Use the built-in **GraphiQL UI**.
 
